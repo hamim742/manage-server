@@ -4,11 +4,11 @@
   "description": "Express + Prisma + PostgreSQL modern backend boilerplate.",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "node init && ts-node-dev --respawn --transpile-only --ignore-watch node_modules src/server.ts",
-    "build": "node init && prisma generate && tsc",
+    "dev": "ts-node-dev --respawn --transpile-only --ignore-watch node_modules src/server.ts",
+    "build": "prisma generate && tsc",
     "postinstall": "prisma generate",
     "seed": "ts-node prisma/seed.ts",
-    "start": "node init && node dist/server.js"
+    "start": "node dist/server.js"
   },
   "prisma": {
     "seed": "ts-node prisma/seed.ts"
